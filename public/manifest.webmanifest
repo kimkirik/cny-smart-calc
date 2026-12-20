@@ -1,0 +1,23 @@
+{
+  "name": "위안화 똑똑 환율계산기",
+  "short_name": "위안화계산기",
+  "description": "중국 여행 필수! 원화·위안화·달러 실시간 동시 환산, 오프라인 캐시, 200위안 분할 결제, 흥정·N빵·지출 기록장",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f9",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

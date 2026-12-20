@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.wrangler/
+android/.gradle/
+android/app/build/
+android/app/src/main/assets/web/
+apps.json.backup_*
+verification/
+.DS_Store

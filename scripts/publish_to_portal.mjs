@@ -5,7 +5,7 @@ import { randomBytes, pbkdf2Sync, createCipheriv, createDecipheriv, createHash }
 const portalRoot =
   '/Users/kimkirik/Documents/Codex/2026-10-10/pwd-https-kirik-apps-pages-dev/restored-kirik-apps-portal-source';
 const projectRoot = '/Volumes/lucahdd/Antigravity/cny-smart-calc';
-const apkPath = '/Volumes/lucahdd/Antigravity/위안화_똑똑환율계산기_v1.0.0.apk';
+const apkPath = '/Volumes/lucahdd/Antigravity/위안화_똑똑환율계산기_v1.0.2.apk';
 const password = Buffer.from('!kirik1004!', 'utf8');
 
 // 1. 기존 apps.json 백업
@@ -76,10 +76,10 @@ const encryptedDownload = {
     iv: probe.iv,
     ciphertext: probe.encrypted.toString('base64'),
   },
-  filename: 'cny-smart-calc-1.0.0.apk',
+  filename: 'cny-smart-calc-1.0.2.apk',
   label: 'Android APK 다운로드',
   platform: 'Android 8.0 이상',
-  app_version: '1.0.0',
+  app_version: '1.0.2',
   size_bytes: apkBytes.length,
   sha256: digest,
   parts,
